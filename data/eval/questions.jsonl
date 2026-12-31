@@ -1,0 +1,8 @@
+{"query": "What are the ICU visiting hours?", "ground_truth": "11:00 to 13:00 and 17:00 to 19:00, one immediate family member at a time, age 16 or older."}
+{"query": "Can children visit someone in the ICU?", "ground_truth": "Visitors to the ICU must be 16 or older."}
+{"query": "How long do I have to apply for financial assistance?", "ground_truth": "Within 180 days of the first statement."}
+{"query": "Which scans need pre-authorisation?", "ground_truth": "MRI and CT, as well as planned surgery."}
+{"query": "How far ahead should I cancel an appointment?", "ground_truth": "At least 24 hours ahead."}
+{"query": "Do I need to fast before a blood test?", "ground_truth": "Fasting tests require water only for 8 hours beforehand."}
+{"query": "Can I drive home after sedation?", "ground_truth": "No. You must not drive for 24 hours."}
+{"query": "How do I get a copy of my medical record?", "ground_truth": "Request it from the Records Office at (425) 555-0130; it takes up to 30 days."}

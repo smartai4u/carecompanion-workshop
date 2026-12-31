@@ -1,0 +1,13 @@
+.env
+.venv/
+output/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.azure/
+infra/main.json
+.streamlit/secrets.toml
+.claude/
+# Source material kept locally, not for publication
+Prompt Documentation Folder/

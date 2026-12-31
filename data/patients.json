@@ -1,0 +1,50 @@
+[
+  {
+    "patient_id": "P1001",
+    "name": "Maria Rivera",
+    "date_of_birth": "1961-03-14",
+    "phone": "555-0141"
+  },
+  {
+    "patient_id": "P1002",
+    "name": "James Whitfield",
+    "date_of_birth": "1975-11-02",
+    "phone": "555-0142"
+  },
+  {
+    "patient_id": "P1003",
+    "name": "Aisha Bello",
+    "date_of_birth": "1990-07-21",
+    "phone": "555-0143"
+  },
+  {
+    "patient_id": "P1004",
+    "name": "Chen Wei",
+    "date_of_birth": "1948-01-30",
+    "phone": "555-0144"
+  },
+  {
+    "patient_id": "P1005",
+    "name": "Sofia Lindqvist",
+    "date_of_birth": "2001-09-09",
+    "phone": "555-0145"
+  },
+  {
+    "patient_id": "P1006",
+    "name": "Arjun Mehta",
+    "date_of_birth": "1983-05-17",
+    "phone": "555-0146"
+  },
+  {
+    "patient_id": "P1007",
+    "name": "Grace Kim",
+    "date_of_birth": "1968-12-05",
+    "phone": "555-0147"
+  },
+  {
+    "patient_id": "P1008",
+    "name": "Omar Haddad",
+    "date_of_birth": "1955-08-26",
+    "phone": "555-0148"
+  }
+]

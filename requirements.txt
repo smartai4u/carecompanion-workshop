@@ -1,0 +1,18 @@
+# Microsoft
+azure-ai-projects==2.12.1
+azure-identity==1.27.1
+agent-framework-core==1.29.0
+agent-framework-foundry==2.1.0
+agent-framework-openai==1.19.1
+azure-ai-contentunderstanding==1.1.0
+azure-ai-evaluation==1.18.12
+azure-search-documents==12.1.0
+azure-monitor-opentelemetry==1.8.13
+openai==3.77.0
+# Open standard and open source (see docs/architecture.md for why)
+mcp==2.4.1
+python-dotenv>=1.0
+streamlit==1.69.0
+reportlab==5.2.0
+# This package
+-e .

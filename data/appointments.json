@@ -1,0 +1,50 @@
+[
+  {
+    "appointment_id": "A5001",
+    "patient_id": "P1001",
+    "doctor_id": "D01",
+    "days_from_today": 12,
+    "time": "09:30",
+    "reason": "Follow-up after hospital stay"
+  },
+  {
+    "appointment_id": "A5002",
+    "patient_id": "P1002",
+    "doctor_id": "D02",
+    "days_from_today": 3,
+    "time": "14:00",
+    "reason": "Annual physical"
+  },
+  {
+    "appointment_id": "A5003",
+    "patient_id": "P1003",
+    "doctor_id": "D03",
+    "days_from_today": 9,
+    "time": "11:15",
+    "reason": "Knee pain review"
+  },
+  {
+    "appointment_id": "A5004",
+    "patient_id": "P1004",
+    "doctor_id": "D05",
+    "days_from_today": 5,
+    "time": "08:45",
+    "reason": "Chest X-ray"
+  },
+  {
+    "appointment_id": "A5005",
+    "patient_id": "P1006",
+    "doctor_id": "D04",
+    "days_from_today": 2,
+    "time": "07:30",
+    "reason": "Fasting blood work"
+  },
+  {
+    "appointment_id": "A5006",
+    "patient_id": "P1008",
+    "doctor_id": "D01",
+    "days_from_today": 20,
+    "time": "10:00",
+    "reason": "Blood pressure review"
+  }
+]
