@@ -24,6 +24,10 @@ You need Python 3.10+, Azure CLI, and a subscription where you can create resour
 
 ```powershell
 python -m venv .venv
+ 'or'
+ py -3.13 -m venv .venv
+
+ .\.venv\Scripts\python.exe -m pip --version
 ```
 ```powershell
 .venv\Scripts\Activate.ps1
