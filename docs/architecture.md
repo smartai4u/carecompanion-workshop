@@ -2,38 +2,43 @@
 
 ```mermaid
 flowchart TB
-  subgraph Client
-    UI[Streamlit demo UI]
-    Labs[Lab scripts]
-  end
-  subgraph Package[carecompanion package]
-    Screen[Emergency screen]
-    Coord[Coordinator agent]
-    Spec[Specialist agents]
-    Tools[Function tools]
-    MCP[MCP server]
-  end
-  subgraph Azure
-    Foundry[Microsoft Foundry: models, agents, guardrail]
-    Files[File Search vector store]
-    Search[Azure AI Search, optional]
-    CU[Content Understanding]
-    AI[Application Insights]
-  end
-  Data[(Synthetic JSON, policies, PDFs)]
-  Learn[Microsoft Learn MCP server]
-  UI --> Screen
-  Labs --> Screen
-  Screen --> Coord --> Spec --> Tools --> Data
-  Coord --> Foundry
-  Spec --> Foundry
-  Spec --> Files
-  Spec --> CU
-  Labs --> Search
-  Labs --> Learn
-  MCP --> Tools
-  Package --> AI
+  UI["Streamlit demo UI"] --> Screen["Emergency screen (plain code)"]
+  Labs["Lab scripts"] --> Screen
+
+  Screen --> Coord["Agent: coordinator"]
+
+  Coord --> Records["Agent: records_specialist"]
+  Coord --> Sched["Agent: scheduling_specialist"]
+  Coord --> Policy["Agent: policy_specialist"]
+  Coord --> Docs["Agent: documents_specialist"]
+
+  Records --> Read(["Tools: get_today, lookup_patient, get_appointments"])
+  Sched --> Read
+  Sched --> Book(["Tool: book_appointment"])
+  Policy --> FS(["Tool: File Search"])
+  Docs --> Note(["Tool: read_discharge_note"])
+
+  Read --> Data[("Synthetic patient and appointment data")]
+  Book --> Data
+  FS --> Vector[("Policy vector store")]
+  Note --> CU["Azure Content Understanding"]
+  CU --> PDF[("Discharge note PDFs")]
+
+  classDef agent fill:#1f6feb,stroke:#0b3d91,color:#ffffff
+  classDef tool fill:#ffd866,stroke:#8a6d00,color:#1b1b1b
+  class Coord,Records,Sched,Policy,Docs agent
+  class Read,Book,FS,Note tool
 ```
+
+**Blue boxes are agents** (a model with instructions that decides what to do). **Yellow rounded boxes are tools** (what an agent calls to get data or act). Each specialist is also offered to the coordinator as a tool. Microsoft Foundry hosts the models and the guardrail, and Application Insights records traces.
+
+### Other agents and tools
+| Where | Agents | Tools |
+|---|---|---|
+| Patient summary (sequential workflow) | `fact_extractor`, then `plain_language_writer` | None |
+| Labs 2-4 | `carecompanion-agent`, `carecompanion-scheduler`, `carecompanion-policy` | None, the function tools, File Search |
+| Lab 5 | `carecompanion-search` | `search_policies` (Azure AI Search) |
+| Lab 8 | `docs_agent`, `mcp_scheduler` | Microsoft Learn MCP server, the hospital MCP server |
 
 ## A request, step by step
 1. The emergency screen checks the message. An emergency is answered at once, without a model call.
