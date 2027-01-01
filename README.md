@@ -22,12 +22,19 @@ A hands-on workshop and demo. You build a front-desk assistant for **Happiest Ho
 ## Quick start
 You need Python 3.10+, Azure CLI, and a subscription where you can create resources and role assignments.
 
+Create a virtual environment using **one** of these.
+
+Option A, with `python`:
 ```powershell
 python -m venv .venv
- 'or'
- py -3.13 -m venv .venv
-
- .\.venv\Scripts\python.exe -m pip --version
+```
+Option B, with the Windows `py` launcher and Python 3.13:
+```powershell
+py -3.13 -m venv .venv
+```
+Check that it works:
+```powershell
+.\.venv\Scripts\python.exe -m pip --version
 ```
 ```powershell
 .venv\Scripts\Activate.ps1
