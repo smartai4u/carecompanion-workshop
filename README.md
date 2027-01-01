@@ -39,7 +39,7 @@ pip install -r requirements.txt
 az login
 ```
 ```powershell
-./scripts/setup.ps1 -ResourceGroup rg-carecompanion -Location eastus2
+./scripts/setup.ps1 -ResourceGroup rg-carecompanion -Location swedencentral
 ```
 ```powershell
 streamlit run app/streamlit_app.py
