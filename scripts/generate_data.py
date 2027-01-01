@@ -13,7 +13,7 @@ from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 DATA = Path(__file__).resolve().parents[1] / "data"
-HOSPITAL = "Contoso Community Hospital"
+HOSPITAL = "Happiest Hospital"
 MAIN_PHONE = "(425) 555-0100"
 
 DEPARTMENTS = ["Cardiology", "Primary Care", "Orthopedics", "Laboratory", "Radiology"]

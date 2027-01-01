@@ -2,7 +2,7 @@
 
 ## Intent
 An original, runnable Microsoft Foundry workshop and demo: an AI assistant for the front desk
-of a fictional hospital (Contoso Community Hospital). Audience: AI engineers, data engineers
+of a fictional hospital (Happiest Hospital). Audience: AI engineers, data engineers
 and cloud professionals. Success: a learner goes from an empty subscription to a working
 multi-agent assistant by following Markdown labs, and a presenter can demo it from one UI.
 

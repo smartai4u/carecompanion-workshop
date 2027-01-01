@@ -1,6 +1,6 @@
 # CareCompanion: build a healthcare AI assistant with Microsoft Foundry
 
-A hands-on workshop and demo. You build a front-desk assistant for **Contoso Community Hospital**, a fictional hospital, that answers policy questions with citations, manages appointments, reads discharge notes and coordinates several agents.
+A hands-on workshop and demo. You build a front-desk assistant for **Happiest Hospital**, a fictional hospital, that answers policy questions with citations, manages appointments, reads discharge notes and coordinates several agents.
 
 > **Training sample only.** All data is synthetic. It is not a medical device, gives no medical advice and is not ready for real patient data. See [SECURITY.md](SECURITY.md).
 

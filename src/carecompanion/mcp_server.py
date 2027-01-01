@@ -9,7 +9,7 @@ from mcp.server.mcpserver import MCPServer
 
 from .tools import SCHEDULING_TOOLS
 
-server = MCPServer("contoso-hospital")
+server = MCPServer("happiest-hospital")
 for function in SCHEDULING_TOOLS:
     server.add_tool(function)
 

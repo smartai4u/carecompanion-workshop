@@ -1,6 +1,6 @@
 """Agent instructions, kept in one place so learners can tune them."""
 
-HOSPITAL = "Contoso Community Hospital"
+HOSPITAL = "Happiest Hospital"
 MAIN_PHONE = "(425) 555-0100"
 
 SAFETY_RULES = f"""

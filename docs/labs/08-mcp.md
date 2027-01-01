@@ -25,7 +25,7 @@ Create `.vscode/mcp.json`, with the path to your virtual environment's Python:
 ```json
 {
   "servers": {
-    "contoso-hospital": {
+    "happiest-hospital": {
       "type": "stdio",
       "command": "${workspaceFolder}/.venv/Scripts/python.exe",
       "args": ["-m", "carecompanion.mcp_server"]
