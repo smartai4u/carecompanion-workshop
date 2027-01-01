@@ -16,7 +16,7 @@ No virtual machine is needed. You can also open the repository in GitHub Codespa
 
 ### 1. Get the code
 ```powershell
-git clone https://github.com/smartai4u/carecompanion-workshop.git carecompanion
+git clone https://github.com/smartai4u/carecompanion.git
 ```
 ```powershell
 cd carecompanion
