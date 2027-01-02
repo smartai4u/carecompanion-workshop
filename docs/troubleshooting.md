@@ -9,7 +9,7 @@
 | Model or SKU not available | Check the region with `az cognitiveservices model list -l <region>`. |
 | `AuthorizationFailed` on role assignments | You need Owner, or Contributor plus User Access Administrator. |
 | `FlagMustBeSetForRestore` | A deleted resource with the same name is still soft-deleted. Purge it: `az cognitiveservices account purge -n <name> -g <group> -l <region>`. |
-| Cannot create a free Search service | A subscription allows one. Use the default `basic` SKU. |
+| Cannot create a free Search service | A subscription allows one. Delete the unused one, or use the default `basic` SKU. |
 
 ## Running the labs
 | Symptom | Fix |

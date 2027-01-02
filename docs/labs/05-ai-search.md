@@ -1,6 +1,6 @@
 # Lab 5 (optional): Azure AI Search and Foundry IQ
 
-**Time:** 30 minutes. **Cost:** a Basic search service is billed for every hour it exists.
+**Time:** 30 minutes. **Cost:** free on the Free tier. The default Basic tier is billed for every hour the service exists.
 
 ## Objective
 Control chunking, embeddings and ranking yourself, the way most enterprise RAG systems do.
@@ -14,8 +14,13 @@ Control chunking, embeddings and ranking yourself, the way most enterprise RAG s
 ## Steps
 1. Deploy with search, if you have not already:
    ```powershell
-   ./scripts/setup.ps1 -ResourceGroup rg-carecompanion -WithSearch
+   ./scripts/setup.ps1 -ResourceGroup rg-carecompanion -Location <your-region> -WithSearch -SearchSku free
    ```
+   macOS or Linux:
+   ```bash
+   ./scripts/setup.sh rg-carecompanion <your-region> --free
+   ```
+   A subscription allows one Free service (50 MB, 3 indexes), which is enough for this lab. An inactive one might be deleted. For Basic, leave out `-SearchSku free`, or use `--with-search` instead of `--free`.
 2. Read `split_sections`, `build_search_index` and `search_policies` in [knowledge.py](../../src/carecompanion/knowledge.py).
 3. Run:
    ```powershell

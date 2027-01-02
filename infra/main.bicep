@@ -148,7 +148,6 @@ resource search 'Microsoft.Search/searchServices@2025-05-01' = if (deploySearch)
   location: location
   tags: tags
   sku: { name: searchSku }
-  identity: { type: 'SystemAssigned' }
   properties: {
     replicaCount: 1
     partitionCount: 1

@@ -63,12 +63,13 @@ Windows:
 ```powershell
 ./scripts/setup.ps1 -ResourceGroup rg-carecompanion -Location eastus2
 ```
-Add `-WithSearch` if you will do Lab 5. It creates a Basic Azure AI Search service, billed for every hour it exists.
+Add `-WithSearch` if you will do Lab 5. It creates a Basic Azure AI Search service, billed for every hour it exists. Add `-SearchSku free` as well to use the Free tier (one per subscription).
 
 macOS or Linux:
 ```bash
-./scripts/setup.sh rg-carecompanion eastus2 --with-search
+./scripts/setup.sh rg-carecompanion eastus2 --free
 ```
+Use `--with-search` instead of `--free` for the Basic tier.
 
 This deploys [infra/main.bicep](../../infra/main.bicep):
 

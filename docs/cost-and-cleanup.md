@@ -7,7 +7,7 @@
 | File Search | Vector storage and tool calls |
 | Content Understanding | Per page analyzed |
 | Application Insights / Log Analytics | Per GB ingested |
-| Azure AI Search (optional) | **Hourly while the service exists**, even when idle |
+| Azure AI Search (optional) | Free on the Free tier (one per subscription). On Basic, **hourly while the service exists**, even when idle |
 
 Prices vary by region and change over time, so check the [Azure pricing calculator](https://azure.microsoft.com/pricing/calculator/). Without Azure AI Search, a single run of the labs uses little. Set a [budget alert](https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-acm-create-budgets).
 
