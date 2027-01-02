@@ -15,7 +15,8 @@ AI engineers, data engineers and cloud professionals with basic Python. About 4 
 | 2:45 | Lab 6: documents |
 | 3:10 | Lab 7: multi-agent |
 | 3:40 | Labs 8-10: MCP, safety, evaluation |
-| 4:30 | Cleanup and discussion |
+| 4:30 | Optional Lab 11: a partner's agent over A2A (30 minutes) |
+| 5:00 | Cleanup and discussion |
 
 ## One week before
 - [ ] Each attendee has a subscription where they can create role assignments.

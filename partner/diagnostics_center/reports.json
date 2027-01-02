@@ -1,0 +1,15 @@
+{
+  "P1001": {
+    "date_of_birth": "1961-03-14",
+    "reports": [
+      {"report_id": "BL-2001", "test": "Kidney function panel", "status": "final", "days_ago": 2},
+      {"report_id": "BL-2002", "test": "Complete blood count", "status": "final", "days_ago": 2}
+    ]
+  },
+  "P1004": {
+    "date_of_birth": "1948-01-30",
+    "reports": [
+      {"report_id": "BL-2003", "test": "Repeat chest X-ray", "status": "not yet performed", "days_ago": null}
+    ]
+  }
+}

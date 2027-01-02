@@ -27,6 +27,14 @@
 | Policy changes are ignored | Recreate the vector store: `ensure_vector_store(recreate=True)`. |
 | An answer differs from the lab's "expected behaviour" | Model output varies. Ask again. If it keeps failing, tighten the instructions in `prompts.py` or enforce the rule in code. |
 
+## Lab 11 (A2A)
+| Symptom | Fix |
+|---|---|
+| `Cannot reach the partner` | Start `python partner/diagnostics_center/server.py` in a second terminal. |
+| Port 9000 in use | Set `DIAGNOSTICS_PORT` for the partner, and `DIAGNOSTICS_A2A_URL` to match for the hospital. |
+| `HTTP 401` from your own calls | Both terminals need the same `DIAGNOSTICS_A2A_TOKEN`, or neither should set it. |
+| `No module named 'a2a'` or `'langgraph'` | `pip install -r requirements-a2a.txt` |
+
 ## Demo UI
 | Symptom | Fix |
 |---|---|

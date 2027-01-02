@@ -39,6 +39,7 @@ flowchart TB
 | Labs 2-4 | `carecompanion-agent`, `carecompanion-scheduler`, `carecompanion-policy` | None, the function tools, File Search |
 | Lab 5 | `carecompanion-search` | `search_policies` (Azure AI Search) |
 | Lab 8 | `docs_agent`, `mcp_scheduler` | Microsoft Learn MCP server, the hospital MCP server |
+| [Lab 11](labs/11-a2a.md) | `diagnostics_specialist`, and a partner's agent reached over A2A | `lookup_patient`, `get_diagnostic_reports` |
 
 ## A request, step by step
 1. The emergency screen checks the message. An emergency is answered at once, without a model call.
@@ -64,6 +65,8 @@ flowchart TB
 | Model Context Protocol SDK | MCP is an open standard with its own SDK |
 | ReportLab | Creates the sample PDFs; only needed to regenerate data |
 | python-dotenv, pytest | Loading settings and running tests |
+| A2A SDK | An open protocol for agent-to-agent calls (Lab 11) |
+| LangGraph, Starlette, Uvicorn | The dummy partner must not be built on a Microsoft platform (Lab 11) |
 
 ## From workshop to production
 Add user sign-in and per-patient authorisation, a real scheduling system behind an API, private networking, audit logging, human approval for changes, continuous evaluation and a clinical safety review. Hosting options include [Foundry hosted agents](https://learn.microsoft.com/azure/foundry/agents/quickstarts/quickstart-hosted-agent) and Azure Container Apps. Neither is included here.

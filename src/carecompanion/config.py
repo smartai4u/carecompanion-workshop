@@ -22,6 +22,7 @@ class Settings:
     embedding_model: str
     search_endpoint: str
     app_insights_connection_string: str
+    diagnostics_url: str = ""  # Lab 11: A2A address of the partner agent
 
 
 @lru_cache
@@ -37,6 +38,7 @@ def settings() -> Settings:
         embedding_model=os.getenv("EMBEDDING_MODEL", "text-embedding-3-large"),
         search_endpoint=os.getenv("SEARCH_ENDPOINT", ""),
         app_insights_connection_string=os.getenv("APPLICATIONINSIGHTS_CONNECTION_STRING", ""),
+        diagnostics_url=os.getenv("DIAGNOSTICS_A2A_URL", ""),
     )
 
 

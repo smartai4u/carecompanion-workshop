@@ -18,6 +18,7 @@ A hands-on workshop and demo. You build a front-desk assistant for **Happiest Ho
 | [8](docs/labs/08-mcp.md) | Remote and local tool servers | Model Context Protocol |
 | [9](docs/labs/09-safety-tracing.md) | Guardrails and tracing | Guardrails, Application Insights |
 | [10](docs/labs/10-evaluation.md) | Quality evaluation | Azure AI Evaluation SDK |
+| [11](docs/labs/11-a2a.md) | A partner's agent (optional) | Agent2Agent (A2A), Microsoft Agent Framework |
 
 ## Quick start
 You need Python 3.10+, Azure CLI, and a subscription where you can create resources and role assignments.
@@ -62,6 +63,7 @@ data/      Synthetic patients, appointments, policies, discharge notes, evaluati
 docs/      Labs, architecture, facilitator guide, demo script
 infra/     Bicep template
 labs/      One short script per lab
+partner/   Dummy third-party diagnostics agent for Lab 11
 scripts/   Setup, teardown, data generator
 src/       The carecompanion package shared by labs, demo and tests
 tests/     Offline tests (no Azure needed)

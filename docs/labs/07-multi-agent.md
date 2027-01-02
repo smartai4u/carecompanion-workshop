@@ -41,4 +41,4 @@ The trace shows at least two different specialists.
 ## Try it
 Add a billing specialist, or make booking require human approval (Agent Framework supports `approval_mode="always_require"` on tools).
 
-Next: [Lab 8](08-mcp.md)
+Next: [Lab 8](08-mcp.md). Later, [Lab 11](11-a2a.md) adds a partner's agent to this team.

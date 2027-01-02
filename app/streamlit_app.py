@@ -10,6 +10,7 @@ import threading
 
 import streamlit as st
 
+from carecompanion.config import settings
 from carecompanion.documents import NOTES_DIR, extract_summary, note_markdown
 from carecompanion.orchestration import CareTeam, after_visit_summary
 from carecompanion.prompts import HOSPITAL
@@ -22,6 +23,7 @@ EXAMPLES = [
     "Check Maria Rivera's discharge note and book the cardiology follow-up only if needed.",
     "My father has chest pain right now.",
 ]
+DIAGNOSTICS_EXAMPLE = "Has Maria Rivera's blood test been reported by the diagnostic center?"
 
 
 @st.cache_resource
@@ -53,7 +55,8 @@ st.caption(f"Front-desk assistant for {HOSPITAL}. Fictional hospital, synthetic 
 
 with st.sidebar:
     st.header("Try asking")
-    picked = next((q for q in EXAMPLES if st.button(q, width="stretch")), None)
+    examples = EXAMPLES + ([DIAGNOSTICS_EXAMPLE] if settings().diagnostics_url else [])
+    picked = next((q for q in examples if st.button(q, width="stretch")), None)
     st.divider()
     if st.button("New conversation", width="stretch"):
         st.session_state.clear()

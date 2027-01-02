@@ -29,4 +29,4 @@ You can name the weakest question and say why it scored low.
 Change `POLICY` in `prompts.py` (for example, remove the citation rule), evaluate again and compare.
 
 ## Clean up
-You have finished the labs. Delete your resources: [cost and cleanup](../cost-and-cleanup.md).
+You have finished the core labs. Optional next step: [Lab 11, A2A](11-a2a.md). When you are done, delete your resources: [cost and cleanup](../cost-and-cleanup.md).

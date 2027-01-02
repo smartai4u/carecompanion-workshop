@@ -69,10 +69,20 @@ class CareTeam:
                 [read_discharge_note],
             ),
         }
+        coordinator_instructions = prompts.COORDINATOR
+        if settings().diagnostics_url:  # Lab 11: add the partner, reached over A2A
+            from .a2a_client import get_diagnostic_reports
+
+            specialists["diagnostics_specialist"] = (
+                "Checks test report status at the external diagnostic center.",
+                prompts.DIAGNOSTICS,
+                [lookup_patient, get_diagnostic_reports],
+            )
+            coordinator_instructions += prompts.COORDINATOR_DIAGNOSTICS
         self.coordinator = Agent(
             client=client,
             name="coordinator",
-            instructions=prompts.COORDINATOR,
+            instructions=coordinator_instructions,
             tools=[
                 self._delegate(name, Agent(client=client, name=name, instructions=instructions, tools=tools), description)
                 for name, (description, instructions, tools) in specialists.items()
