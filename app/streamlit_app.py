@@ -1,6 +1,8 @@
 """Demo UI: chat with the care team and see which specialists did the work.
 
-Run: streamlit run app/streamlit_app.py
+Run with the virtual environment's Python:
+  Windows:      .venv/Scripts/python -m streamlit run app/streamlit_app.py
+  macOS, Linux: .venv/bin/python -m streamlit run app/streamlit_app.py
 """
 
 import asyncio

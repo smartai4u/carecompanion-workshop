@@ -30,5 +30,6 @@
 ## Demo UI
 | Symptom | Fix |
 |---|---|
+| `ModuleNotFoundError: No module named 'carecompanion'` in the browser | `streamlit run` picked up a Streamlit outside the virtual environment. Stop it with Ctrl+C and run `.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py` (macOS or Linux: `.venv/bin/python -m streamlit run app/streamlit_app.py`). |
 | Blank page for a while on first load | The app is signing in and finding the vector store. Wait up to 30 seconds. |
-| Port 8501 in use | `streamlit run app/streamlit_app.py --server.port 8502` |
+| Port 8501 in use | `.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py --server.port 8502` |

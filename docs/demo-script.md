@@ -1,8 +1,13 @@
 # 10-minute demo script
 
 ## Before the demo
+Windows:
 ```powershell
-streamlit run app/streamlit_app.py
+.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
+```
+macOS or Linux:
+```bash
+.venv/bin/python -m streamlit run app/streamlit_app.py
 ```
 Open http://localhost:8501, click **Reset demo bookings**, and run one question to warm up.
 

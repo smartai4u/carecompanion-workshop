@@ -48,8 +48,9 @@ az login
 ```powershell
 ./scripts/setup.ps1 -ResourceGroup rg-carecompanion -Location swedencentral
 ```
+Start the demo app with the virtual environment's Python:
 ```powershell
-streamlit run app/streamlit_app.py
+.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
 ```
 
 macOS and Linux commands are in [Lab 0](docs/labs/00-setup.md). **When you finish, [delete your resources](docs/cost-and-cleanup.md).**
