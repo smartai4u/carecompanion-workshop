@@ -18,6 +18,9 @@ AI engineers, data engineers and cloud professionals with basic Python. About 4 
 | 4:30 | Optional Lab 11: a partner's agent over A2A (30 minutes) |
 | 5:00 | Cleanup and discussion |
 
+## Lab 12 (Fabric ontology)
+Run it as a separate 2-3 hour session. Beforehand: a Fabric administrator enables the tenant settings, a paid F2 or higher capacity is ready, and you have completed the lab once yourself, because it uses preview features.
+
 ## One week before
 - [ ] Each attendee has a subscription where they can create role assignments.
 - [ ] Check model quota in your region. Quota is shared by everyone in one subscription.

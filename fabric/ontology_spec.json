@@ -1,0 +1,37 @@
+{
+  "name": "HappiestHospitalOntology",
+  "lakehouse": "HospitalLakehouse",
+  "eventhouse": "HospitalTelemetry",
+  "entities": [
+    {"name": "Department", "table": "departments", "key": "department_id", "display": "department_name"},
+    {"name": "Clinician", "table": "clinicians", "key": "clinician_id", "display": "clinician_name"},
+    {"name": "Patient", "table": "patients", "key": "patient_id", "display": "patient_name"},
+    {"name": "Ward", "table": "wards", "key": "ward_id", "display": "ward_name"},
+    {"name": "Bed", "table": "beds", "key": "bed_id", "display": "bed_label"},
+    {"name": "Admission", "table": "admissions", "key": "admission_id", "display": "admission_id"},
+    {"name": "Appointment", "table": "appointments", "key": "appointment_id", "display": "appointment_id"},
+    {"name": "FollowUp", "table": "follow_ups", "key": "follow_up_id", "display": "follow_up_id"},
+    {"name": "Medication", "table": "medications", "key": "medication_id", "display": "medication_name"},
+    {"name": "Prescription", "table": "prescriptions", "key": "prescription_id", "display": "prescription_id"},
+    {"name": "DiagnosticCentre", "table": "diagnostic_centres", "key": "centre_id", "display": "centre_name"},
+    {"name": "DiagnosticTest", "table": "diagnostic_tests", "key": "test_id", "display": "test_name"}
+  ],
+  "relationships": [
+    {"name": "employs", "origin": "Department", "origin_property": "department_id", "target": "Clinician", "target_property": "department_id"},
+    {"name": "runsWard", "origin": "Department", "origin_property": "department_id", "target": "Ward", "target_property": "department_id"},
+    {"name": "containsBed", "origin": "Ward", "origin_property": "ward_id", "target": "Bed", "target_property": "ward_id"},
+    {"name": "hasAdmission", "origin": "Patient", "origin_property": "patient_id", "target": "Admission", "target_property": "patient_id"},
+    {"name": "occupiesBed", "origin": "Admission", "origin_property": "bed_id", "target": "Bed", "target_property": "bed_id"},
+    {"name": "attendedBy", "origin": "Admission", "origin_property": "clinician_id", "target": "Clinician", "target_property": "clinician_id"},
+    {"name": "hasAppointment", "origin": "Patient", "origin_property": "patient_id", "target": "Appointment", "target_property": "patient_id"},
+    {"name": "seenBy", "origin": "Appointment", "origin_property": "clinician_id", "target": "Clinician", "target_property": "clinician_id"},
+    {"name": "bookedWith", "origin": "Appointment", "origin_property": "department_id", "target": "Department", "target_property": "department_id"},
+    {"name": "requiresFollowUp", "origin": "Admission", "origin_property": "admission_id", "target": "FollowUp", "target_property": "admission_id"},
+    {"name": "owedTo", "origin": "FollowUp", "origin_property": "department_id", "target": "Department", "target_property": "department_id"},
+    {"name": "resultedIn", "origin": "Admission", "origin_property": "admission_id", "target": "Prescription", "target_property": "admission_id"},
+    {"name": "prescribes", "origin": "Prescription", "origin_property": "medication_id", "target": "Medication", "target_property": "medication_id"},
+    {"name": "hasTest", "origin": "Patient", "origin_property": "patient_id", "target": "DiagnosticTest", "target_property": "patient_id"},
+    {"name": "performedAt", "origin": "DiagnosticTest", "origin_property": "centre_id", "target": "DiagnosticCentre", "target_property": "centre_id"}
+  ],
+  "time_series": {"entity": "Admission", "table": "vital_readings", "join": "admission_id", "timestamp": "recorded_at", "values": ["heart_rate", "oxygen_saturation"]}
+}
